@@ -116,10 +116,10 @@
       "source": {
         "source": "url",
         "url": "https://github.com/nuko-nova-dynamics/nuko-nova-unslop.git",
-        "ref": "nuko-nova-unslop-marketplace-v0.11.0",
-        "sha": "1e2e59c817f35e50f9e86426f25eec22df3e43ec"
+        "ref": "nuko-nova-unslop-marketplace-v0.12.0",
+        "sha": "e7ddb7822b6309e50366e0532e7e8041b74c7eee"
       },
-      "version": "0.11.0",
+      "version": "0.12.0",
       "description": "Human-writing standard for every human-facing response and artifact: no slop or cringe, with facts, voice, and genre preserved.",
       "author": {
         "name": "Nuko Nova Dynamics",
