@@ -168,6 +168,56 @@
         "authentication": "ON_INSTALL"
       },
       "category": "Productivity"
+    },
+    {
+      "name": "frontend-design-no-slop",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/nuko-nova-dynamics/frontend-design-no-slop.git",
+        "ref": "frontend-design-no-slop-marketplace-v0.1.0",
+        "sha": "39287ada12334aa9e5a0066978aae1e7f4d69c38"
+      },
+      "version": "0.1.0",
+      "description": "Design guidance for websites, apps, game UI, PDFs and embedded UI that checks the result against Impeccable's catalog of AI-generated design tells.",
+      "author": {
+        "name": "Nuko Nova Dynamics",
+        "email": "hello@nukonova.com"
+      },
+      "homepage": "https://github.com/nuko-nova-dynamics/frontend-design-no-slop",
+      "repository": "https://github.com/nuko-nova-dynamics/frontend-design-no-slop",
+      "license": "Apache-2.0",
+      "keywords": [
+        "design",
+        "frontend",
+        "ui",
+        "ux",
+        "anti-slop",
+        "impeccable",
+        "native-apps",
+        "game-ui"
+      ],
+      "interface": {
+        "displayName": "Frontend Design No Slop",
+        "shortDescription": "Design any UI with a point of view and check it against Impeccable's slop catalog.",
+        "longDescription": "Plan, build and verify the look of websites, web and native apps, game menus and HUDs, PDFs and slides, and embedded UI. Uses Impeccable's 59 detector rules as the standard for spotting AI-generated design, with notes on how each tell appears outside the web.",
+        "developerName": "Nuko Nova Dynamics",
+        "category": "Developer Tools",
+        "capabilities": [
+          "Read",
+          "Write"
+        ],
+        "websiteURL": "https://github.com/nuko-nova-dynamics/frontend-design-no-slop",
+        "defaultPrompt": [
+          "Redesign this landing page so it stops looking generated.",
+          "Polish this dashboard's UI and UX without changing what it does.",
+          "Check this screen against the Impeccable catalog and fix what fires."
+        ]
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
     }
   ]
 }

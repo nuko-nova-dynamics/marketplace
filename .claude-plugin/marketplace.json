@@ -2,7 +2,7 @@
   "$schema": "https://code.claude.com/marketplace.schema.json",
   "name": "nuko-nova-tools",
   "description": "Claude Code plugins built at Nuko Nova Dynamics.",
-  "version": "1.31.20",
+  "version": "1.32.0",
   "owner": {
     "name": "Nuko Nova Dynamics",
     "email": "hello@nukonova.com",
@@ -256,6 +256,43 @@
         "secrets",
         "1password",
         "env"
+      ]
+    },
+    {
+      "name": "frontend-design-no-slop",
+      "displayName": "Frontend Design No Slop",
+      "version": "0.1.0",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/nuko-nova-dynamics/frontend-design-no-slop.git",
+        "ref": "frontend-design-no-slop-marketplace-v0.1.0",
+        "sha": "39287ada12334aa9e5a0066978aae1e7f4d69c38"
+      },
+      "description": "Design guidance for websites, apps, game UI, PDFs and embedded UI that checks the result against Impeccable's catalog of AI-generated design tells.",
+      "author": {
+        "name": "Nuko Nova Dynamics",
+        "email": "hello@nukonova.com",
+        "url": "https://nukonova.com"
+      },
+      "homepage": "https://github.com/nuko-nova-dynamics/frontend-design-no-slop",
+      "repository": "https://github.com/nuko-nova-dynamics/frontend-design-no-slop",
+      "license": "Apache-2.0",
+      "keywords": [
+        "design",
+        "frontend",
+        "ui",
+        "ux",
+        "anti-slop",
+        "impeccable",
+        "native-apps",
+        "game-ui"
+      ],
+      "category": "developer-tools",
+      "tags": [
+        "design",
+        "ui",
+        "anti-slop",
+        "impeccable"
       ]
     }
   ]
