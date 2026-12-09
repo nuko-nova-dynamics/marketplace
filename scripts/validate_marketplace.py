@@ -12,13 +12,14 @@ ROOT = Path(__file__).resolve().parents[1]
 CODEX_PATH = ROOT / ".agents" / "plugins" / "marketplace.json"
 CLAUDE_PATH = ROOT / ".claude-plugin" / "marketplace.json"
 SHA_RE = re.compile(r"^[0-9a-f]{40}$")
-EXPECTED_MARKETPLACE_VERSION = "1.31.20"
-EXPECTED_CODEX = ["cld", "nuko-nova-legal", "nuko-nova-unslop"]
-EXPECTED_CLAUDE = ["cdx", "nuko-nova-legal", "nuko-nova-unslop", "docs-first", "lightbox", "statusline-hud", "secrets-env"]
+EXPECTED_MARKETPLACE_VERSION = "1.32.0"
+EXPECTED_CODEX = ["cld", "nuko-nova-legal", "nuko-nova-unslop", "frontend-design-no-slop"]
+EXPECTED_CLAUDE = ["cdx", "nuko-nova-legal", "nuko-nova-unslop", "docs-first", "lightbox", "statusline-hud", "secrets-env", "frontend-design-no-slop"]
 EXPECTED_CODEX_VERSIONS = {
     "cld": "0.3.1",
     "nuko-nova-legal": "0.1.1",
     "nuko-nova-unslop": "0.12.0",
+    "frontend-design-no-slop": "0.1.0",
 }
 EXPECTED_CLAUDE_VERSIONS = {
     "cdx": "0.8.13",
@@ -28,10 +29,12 @@ EXPECTED_CLAUDE_VERSIONS = {
     "lightbox": "0.3.3",
     "statusline-hud": "0.1.1",
     "secrets-env": "0.4.0",
+    "frontend-design-no-slop": "0.1.0",
 }
 DUAL_CLIENT_DISPLAY_NAMES = {
     "nuko-nova-legal": "Nuko Nova Legal",
     "nuko-nova-unslop": "Unslop",
+    "frontend-design-no-slop": "Frontend Design No Slop",
 }
 LEGAL_ARTWORK = {
     "composerIcon": "./assets/icon.png",
